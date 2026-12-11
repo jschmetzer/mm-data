@@ -1,5 +1,7 @@
 # MM Data
 
+> **Personal fork.** This repository is part of Jason Schmetzer's personal fork of the MegaMek suite; the `personal` branch carries its changes. See [About this fork](https://github.com/jschmetzer/mekhq/blob/personal/docs/fork/README.md) and the [fork changelog](https://github.com/jschmetzer/mekhq/blob/personal/docs/fork/CHANGELOG.md).
+
 This is the MegaMek Data Repository. It holds all data used by the suite of MegaMek programs. Unit files, maps, images,
 etc. are all here and normalized.
 
